@@ -1,6 +1,6 @@
 cask "notes-by-halo" do
-  version "1.1.0"
-  sha256 "d4ea51d263b3e35bdf6b1608a37730d3574f972440b4fab772851807d3be31ff"
+  version "1.2.0"
+  sha256 "25908a0b35032d2665151ed6079f209f057db6370835eec358389335147a208e"
 
   url "https://github.com/Halo-Software/homebrew-tap/releases/download/v#{version}/Notes.by.Halo-darwin-arm64-#{version}.zip"
   name "Notes by Halo"
